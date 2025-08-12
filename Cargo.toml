@@ -1,0 +1,8 @@
+[package]
+name = "solididty-treesitter"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+solar = { version = "=0.1.5", package = "solar-compiler", default-features = false }
+tree-sitter-solidity = "=1.2.12"
